@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S. Narmadha Devi | Full Stack Developer & UI/UX Designer</title>
+<meta name="description" content="Portfolio of S. Narmadha Devi — Full Stack Developer, Frontend Developer & UI/UX Designer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Loading Screen -->
+<div class="loader" id="loader">
+  <div class="loader-content">
+    <div class="loader-mark"><span>N</span><span>D</span></div>
+    <div class="loader-bar"><div class="loader-bar-fill" id="loaderFill"></div></div>
+    <p class="loader-text">Loading portfolio<span class="dots"><span>.</span><span>.</span><span>.</span></span></p>
+  </div>
+</div>
+
+<!-- Custom Cursor -->
+<div class="cursor-glow" id="cursorGlow"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- Scroll Progress Bar -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- Particle Background -->
+<canvas id="particles"></canvas>
+
+<!-- Navbar -->
+<header class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="logo">[YOUR LOGO]</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active" data-section="home">Home</a>
+      <a href="#about" class="nav-link" data-section="about">About</a>
+      <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+      <a href="#services" class="nav-link" data-section="services">Services</a>
+      <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+      <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+      <a href="#certifications" class="nav-link" data-section="certifications">Certifications</a>
+      <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <nav class="mobile-nav-links">
+    <a href="#home" class="mobile-nav-link">Home</a>
+    <a href="#about" class="mobile-nav-link">About</a>
+    <a href="#skills" class="mobile-nav-link">Skills</a>
+    <a href="#services" class="mobile-nav-link">Services</a>
+    <a href="#projects" class="mobile-nav-link">Projects</a>
+    <a href="#experience" class="mobile-nav-link">Experience</a>
+    <a href="#certifications" class="mobile-nav-link">Certifications</a>
+    <a href="#contact" class="mobile-nav-link">Contact</a>
+  </nav>
+</div>
+
+<main>
+
+<!-- HOME / HERO -->
+<section id="home" class="hero">
+  <div class="hero-bg-grid"></div>
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+
+  <div class="container hero-container">
+    <div class="hero-text" data-parallax="0.2">
+      <p class="hero-eyebrow reveal">Hello, I'm</p>
+      <h1 class="hero-name reveal">S. Narmadha Devi</h1>
+      <h2 class="hero-role reveal"><span id="typedRole"></span><span class="type-cursor">|</span></h2>
+      <p class="hero-desc reveal">
+        Passionate Computer Science Engineering graduate crafting modern, responsive
+        web experiences with clean code and thoughtful design. I build full stack
+        applications and interfaces that feel effortless to use.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#contact" class="btn btn-primary"><span>Download Resume</span></a>
+        <a href="#contact" class="btn btn-ghost"><span>Contact Me</span></a>
+      </div>
+      <div class="hero-socials reveal">
+        <a href="#" class="social-icon" aria-label="GitHub">⌥</a>
+        <a href="#" class="social-icon" aria-label="LinkedIn">in</a>
+        <a href="#" class="social-icon" aria-label="Instagram">◎</a>
+        <a href="mailto:narmadhasenthil63@gmail.com" class="social-icon" aria-label="Email">✉</a>
+      </div>
+    </div>
+
+    <div class="hero-visual" data-parallax="0.4">
+      <div class="profile-frame">
+        <div class="profile-ring"></div>
+        <div class="profile-glow-ring"></div>
+        <div class="profile-photo">
+          <span class="profile-placeholder-text">[UPLOAD YOUR<br>PROFILE PHOTO]</span>
+        </div>
+        <div class="profile-badge">Fresher<br><span>Open to Work</span></div>
+      </div>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll down">
+    <span class="scroll-cue-line"></span><span class="scroll-cue-text">Scroll</span>
+  </a>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="container">
+    <p class="section-tag reveal">01 — About</p>
+    <h2 class="section-title reveal">About Me</h2>
+
+    <div class="about-grid">
+      <div class="about-photo-wrap reveal">
+        <div class="about-photo glass">
+          <span class="about-photo-placeholder-text">[YOUR PROFESSIONAL PHOTO]</span>
+        </div>
+      </div>
+
+      <div class="about-content">
+        <p class="about-text reveal">
+          I am <strong>S. Narmadha Devi</strong>, a passionate and enthusiastic
+          Computer Science Engineering graduate with a strong interest in
+          Full Stack Development, Web Development, and UI/UX Design. I enjoy
+          building modern, responsive websites and continuously learning new
+          technologies to create innovative solutions.
+        </p>
+        <p class="about-text reveal">
+          My approach blends clean engineering with deliberate design — I care
+          about how an interface feels as much as how it performs. I'm currently
+          looking for opportunities to apply my skills on real-world products
+          and grow as a developer.
+        </p>
+
+        <div class="about-info-grid reveal">
+          <div class="about-info-item">
+            <span class="about-info-label">Name</span>
+            <span class="about-info-value">S. Narmadha Devi</span>
+          </div>
+          <div class="about-info-item">
+            <span class="about-info-label">Location</span>
+            <span class="about-info-value">Tamil Nadu, India</span>
+          </div>
+          <div class="about-info-item">
+            <span class="about-info-label">Degree</span>
+            <span class="about-info-value">B.E Computer Science Engineering</span>
+          </div>
+          <div class="about-info-item">
+            <span class="about-info-label">Experience</span>
+            <span class="about-info-value">Fresher</span>
+          </div>
+        </div>
+
+        <a href="#contact" class="btn btn-primary reveal"><span>Download Resume</span></a>
+      </div>
+    </div>
+
+    <div class="counters reveal">
+      <div class="counter-item glass">
+        <span class="counter-num" data-target="6">0</span><span class="counter-plus">+</span>
+        <p class="counter-label">Projects</p>
+      </div>
+      <div class="counter-item glass">
+        <span class="counter-num" data-target="0">0</span>
+        <p class="counter-label">Internships</p>
+      </div>
+      <div class="counter-item glass">
+        <span class="counter-num" data-target="0">0</span>
+        <p class="counter-label">Clients</p>
+      </div>
+      <div class="counter-item glass">
+        <span class="counter-num" data-target="6">0</span><span class="counter-plus">+</span>
+        <p class="counter-label">Certificates</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section section-alt">
+  <div class="container">
+    <p class="section-tag reveal">02 — Skills</p>
+    <h2 class="section-title reveal">Tools I Build With</h2>
+
+    <div class="skills-grid">
+      <div class="skill-category glass reveal">
+        <h3 class="skill-cat-title"><span class="skill-cat-icon">◧</span> Frontend</h3>
+        <div class="skill-bar-item">
+          <div class="skill-bar-head"><span>HTML5</span><span class="skill-percent">95%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="95"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-head"><span>CSS3</span><span class="skill-percent">90%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-head"><span>JavaScript</span><span class="skill-percent">85%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+        </div>
+      </div>
+
+      <div class="skill-category glass reveal">
+        <h3 class="skill-cat-title"><span class="skill-cat-icon">◨</span> Backend</h3>
+        <div class="skill-bar-item">
+          <div class="skill-bar-head"><span>Node.js</span><span class="skill-percent">80%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-head"><span>Express.js</span><span class="skill-percent">78%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="78"></div></div>
+        </div>
+      </div>
+
+      <div class="skill-category glass reveal">
+        <h3 class="skill-cat-title"><span class="skill-cat-icon">◩</span> Database</h3>
+        <div class="skill-bar-item">
+          <div class="skill-bar-head"><span>MySQL</span><span class="skill-percent">82%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="82"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-head"><span>MongoDB</span><span class="skill-percent">80%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+        </div>
+      </div>
+
+      <div class="skill-category glass reveal">
+        <h3 class="skill-cat-title"><span class="skill-cat-icon">◪</span> Tools</h3>
+        <div class="skill-bar-item">
+          <div class="skill-bar-head"><span>Git &amp; GitHub</span><span class="skill-percent">88%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="88"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-head"><span>VS Code</span><span class="skill-percent">92%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="92"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section">
+  <div class="container">
+    <p class="section-tag reveal">03 — Services</p>
+    <h2 class="section-title reveal">What I Can Do For You</h2>
+
+    <div class="services-grid">
+      <div class="service-card glass reveal">
+        <div class="service-icon">⌨</div>
+        <h3 class="service-title">Web Development</h3>
+        <p class="service-desc">Responsive, fast, and accessible websites built with clean semantic code from scratch.</p>
+      </div>
+      <div class="service-card glass reveal">
+        <div class="service-icon">▣</div>
+        <h3 class="service-title">Mobile Development</h3>
+        <p class="service-desc">Mobile-friendly experiences and responsive layouts that work seamlessly across devices.</p>
+      </div>
+      <div class="service-card glass reveal">
+        <div class="service-icon">◐</div>
+        <h3 class="service-title">UI/UX Design</h3>
+        <p class="service-desc">Thoughtful interface design focused on usability, hierarchy, and visual delight.</p>
+      </div>
+      <div class="service-card glass reveal">
+        <div class="service-icon">✦</div>
+        <h3 class="service-title">AI Solutions</h3>
+        <p class="service-desc">Smart, AI-assisted tools and features that simplify workflows and decision-making.</p>
+      </div>
+      <div class="service-card glass reveal">
+        <div class="service-icon">◫</div>
+        <h3 class="service-title">Final Year Projects</h3>
+        <p class="service-desc">End-to-end academic project development with documentation and presentation support.</p>
+      </div>
+      <div class="service-card glass reveal">
+        <div class="service-icon">↗</div>
+        <h3 class="service-title">Internship Training</h3>
+        <p class="service-desc">Guidance and hands-on mentoring for students starting out in web development.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section section-alt">
+  <div class="container">
+    <p class="section-tag reveal">04 — Projects</p>
+    <h2 class="section-title reveal">Featured Projects</h2>
+
+    <div class="project-filters reveal">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="web">Web Apps</button>
+      <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+      <button class="filter-btn" data-filter="ai">AI Projects</button>
+      <button class="filter-btn" data-filter="college">College Projects</button>
+    </div>
+
+    <div class="projects-grid">
+
+      <div class="project-card glass reveal" data-category="ai college">
+        <div class="project-thumb">
+          <span class="project-thumb-placeholder">[UPLOAD SCREENSHOT]</span>
+          <div class="project-overlay">
+            <a href="#" class="project-link-btn">Live Demo</a>
+            <a href="#" class="project-link-btn">Source Code</a>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">AI Timetable Generator</h3>
+          <p class="project-desc">A smart scheduling tool that auto-generates conflict-free academic timetables.</p>
+          <div class="project-stack"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+        </div>
+      </div>
+
+      <div class="project-card glass reveal" data-category="web college">
+        <div class="project-thumb">
+          <span class="project-thumb-placeholder">[UPLOAD SCREENSHOT]</span>
+          <div class="project-overlay">
+            <a href="#" class="project-link-btn">Live Demo</a>
+            <a href="#" class="project-link-btn">Source Code</a>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Smart Career Guidance Portal</h3>
+          <p class="project-desc">A guidance platform helping students discover career paths based on their skills.</p>
+          <div class="project-stack"><span>Node.js</span><span>Express.js</span><span>MySQL</span></div>
+        </div>
+      </div>
+
+      <div class="project-card glass reveal" data-category="web">
+        <div class="project-thumb">
+          <span class="project-thumb-placeholder">[UPLOAD SCREENSHOT]</span>
+          <div class="project-overlay">
+            <a href="#" class="project-link-btn">Live Demo</a>
+            <a href="#" class="project-link-btn">Source Code</a>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Photography Gallery Website</h3>
+          <p class="project-desc">A visually rich gallery with smooth filtering, lightbox viewing, and elegant grids.</p>
+          <div class="project-stack"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+        </div>
+      </div>
+
+      <div class="project-card glass reveal" data-category="ai web">
+        <div class="project-thumb">
+          <span class="project-thumb-placeholder">[UPLOAD SCREENSHOT]</span>
+          <div class="project-overlay">
+            <a href="#" class="project-link-btn">Live Demo</a>
+            <a href="#" class="project-link-btn">Source Code</a>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Vision Voice Website</h3>
+          <p class="project-desc">An accessibility-focused site exploring voice navigation and visual assistance.</p>
+          <div class="project-stack"><span>JavaScript</span><span>Web Speech API</span><span>CSS3</span></div>
+        </div>
+      </div>
+
+      <div class="project-card glass reveal" data-category="web college">
+        <div class="project-thumb">
+          <span class="project-thumb-placeholder">[UPLOAD SCREENSHOT]</span>
+          <div class="project-overlay">
+            <a href="#" class="project-link-btn">Live Demo</a>
+            <a href="#" class="project-link-btn">Source Code</a>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Learning Management System</h3>
+          <p class="project-desc">A platform for managing courses, assignments, and student progress.</p>
+          <div class="project-stack"><span>Node.js</span><span>MongoDB</span><span>Express.js</span></div>
+        </div>
+      </div>
+
+      <div class="project-card glass reveal" data-category="web">
+        <div class="project-thumb">
+          <span class="project-thumb-placeholder">[UPLOAD SCREENSHOT]</span>
+          <div class="project-overlay">
+            <a href="#" class="project-link-btn">Live Demo</a>
+            <a href="#" class="project-link-btn">Source Code</a>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Personal Portfolio Website</h3>
+          <p class="project-desc">This very site — a premium, glassmorphic dark portfolio built with pure HTML, CSS &amp; JS.</p>
+          <div class="project-stack"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section">
+  <div class="container">
+    <p class="section-tag reveal">05 — Experience</p>
+    <h2 class="section-title reveal">My Journey So Far</h2>
+
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content glass">
+          <span class="timeline-date">2026</span>
+          <h3 class="timeline-title">B.E Computer Science Engineering</h3>
+          <p class="timeline-org">[COLLEGE NAME]</p>
+          <p class="timeline-desc">Completed my engineering degree with a focus on web technologies, data structures, and software development practices.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content glass">
+          <span class="timeline-date">2024 – 2026</span>
+          <h3 class="timeline-title">Self-Driven Full Stack Projects</h3>
+          <p class="timeline-org">Independent Learning</p>
+          <p class="timeline-desc">Built multiple full stack and frontend projects, exploring Node.js, Express, MySQL and MongoDB alongside coursework.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content glass">
+          <span class="timeline-date">2024</span>
+          <h3 class="timeline-title">Final Year Project — AI Timetable Generator</h3>
+          <p class="timeline-org">Academic Project</p>
+          <p class="timeline-desc">Designed and developed an AI-assisted timetable generator as a final year academic project.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content glass">
+          <span class="timeline-date">Now</span>
+          <h3 class="timeline-title">Open to Opportunities</h3>
+          <p class="timeline-org">Freelancer &amp; Fresher</p>
+          <p class="timeline-desc">Actively seeking roles and freelance work in Full Stack Development, Frontend Development, and UI/UX Design.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" class="section section-alt">
+  <div class="container">
+    <p class="section-tag reveal">06 — Certifications</p>
+    <h2 class="section-title reveal">Learning, Certified</h2>
+
+    <div class="certs-grid">
+      <div class="cert-card glass reveal">
+        <div class="cert-icon">✓</div>
+        <h3 class="cert-title">Full Stack Web Development</h3>
+        <p class="cert-org">[ORGANIZATION] · 2025</p>
+        <a href="#" class="cert-link">View Credential →</a>
+      </div>
+      <div class="cert-card glass reveal">
+        <div class="cert-icon">✓</div>
+        <h3 class="cert-title">JavaScript Programming Essentials</h3>
+        <p class="cert-org">[ORGANIZATION] · 2025</p>
+        <a href="#" class="cert-link">View Credential →</a>
+      </div>
+      <div class="cert-card glass reveal">
+        <div class="cert-icon">✓</div>
+        <h3 class="cert-title">UI/UX Design Fundamentals</h3>
+        <p class="cert-org">[ORGANIZATION] · 2025</p>
+        <a href="#" class="cert-link">View Credential →</a>
+      </div>
+      <div class="cert-card glass reveal">
+        <div class="cert-icon">✓</div>
+        <h3 class="cert-title">Database Management with MySQL</h3>
+        <p class="cert-org">[ORGANIZATION] · 2024</p>
+        <a href="#" class="cert-link">View Credential →</a>
+      </div>
+      <div class="cert-card glass reveal">
+        <div class="cert-icon">✓</div>
+        <h3 class="cert-title">Git &amp; GitHub for Developers</h3>
+        <p class="cert-org">[ORGANIZATION] · 2024</p>
+        <a href="#" class="cert-link">View Credential →</a>
+      </div>
+      <div class="cert-card glass reveal">
+        <div class="cert-icon">✓</div>
+        <h3 class="cert-title">Node.js &amp; Express Fundamentals</h3>
+        <p class="cert-org">[ORGANIZATION] · 2024</p>
+        <a href="#" class="cert-link">View Credential →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <div class="container">
+    <p class="section-tag reveal">07 — Contact</p>
+    <h2 class="section-title reveal">Let's Build Something Together</h2>
+    <p class="section-sub reveal">Have a project in mind or an opportunity to share? My inbox is open.</p>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <div class="contact-info-item glass">
+          <span class="contact-info-icon">☎</span>
+          <div><p class="contact-info-label">Phone</p><p class="contact-info-value">+91 97879 06807</p></div>
+        </div>
+        <div class="contact-info-item glass">
+          <span class="contact-info-icon">✉</span>
+          <div><p class="contact-info-label">Email</p><p class="contact-info-value">narmadhasenthil63@gmail.com</p></div>
+        </div>
+        <div class="contact-info-item glass">
+          <span class="contact-info-icon">⚲</span>
+          <div><p class="contact-info-label">Location</p><p class="contact-info-value">Tamil Nadu, India</p></div>
+        </div>
+        <div class="contact-socials">
+          <a href="#" class="social-icon" aria-label="GitHub">⌥</a>
+          <a href="#" class="social-icon" aria-label="LinkedIn">in</a>
+          <a href="#" class="social-icon" aria-label="Instagram">◎</a>
+          <a href="mailto:narmadhasenthil63@gmail.com" class="social-icon" aria-label="Email">✉</a>
+        </div>
+      </div>
+
+      <form class="contact-form glass reveal" id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your full name">
+          <span class="form-error" id="nameError"></span>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com">
+          <span class="form-error" id="emailError"></span>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="What's this about?">
+          <span class="form-error" id="subjectError"></span>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..."></textarea>
+          <span class="form-error" id="messageError"></span>
+        </div>
+        <button type="submit" class="btn btn-primary form-submit"><span id="submitText">Send Message</span></button>
+        <p class="form-success" id="formSuccess">✓ Message sent successfully! I'll get back to you soon.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div class="footer-gradient-line"></div>
+<footer class="footer">
+  <div class="container footer-container">
+    <a href="#home" class="logo">[YOUR LOGO]</a>
+    <nav class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="footer-socials">
+      <a href="#" class="social-icon" aria-label="GitHub">⌥</a>
+      <a href="#" class="social-icon" aria-label="LinkedIn">in</a>
+      <a href="#" class="social-icon" aria-label="Instagram">◎</a>
+      <a href="mailto:narmadhasenthil63@gmail.com" class="social-icon" aria-label="Email">✉</a>
+    </div>
+  </div>
+  <p class="footer-copy">© 2026 S. Narmadha Devi. All rights reserved.</p>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
